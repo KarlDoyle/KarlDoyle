@@ -8,15 +8,13 @@ I build and scale engineering teams, then stay close enough to the work to help 
 
 ## Start here
 
-| Your interest | Start with |
-| --- | --- |
-| Engineering leadership, delivery health and responsible metrics | [Baseline / delivery-health-kit](https://github.com/KarlDoyle/delivery-health-kit) |
-| Applied AI, retrieval and grounded code analysis | [Quarry](https://github.com/KarlDoyle/quarry) |
-| AI-assisted ticket routing and refinement | [Marshal](https://github.com/KarlDoyle/marshal-public) |
-| Explicit AI routing and human-approved workflows | [Moss](https://github.com/KarlDoyle/moss-public) |
-| Reusable AI engineering standards and templates | [AI Starter](https://github.com/KarlDoyle/ai-starter-public) |
-| A live, privacy-conscious public product | [Councillor Tool](https://github.com/KarlDoyle/councillor-tool) |
-| Operational developer tooling and review-flow health | [PR Watch](https://github.com/KarlDoyle/pr-watch) |
+| Project | What it demonstrates | Evidence |
+| --- | --- | --- |
+| [Baseline](https://github.com/KarlDoyle/delivery-health-kit) | Engineering leadership, delivery health, reliability and responsible metrics | [Offline demo](https://github.com/KarlDoyle/delivery-health-kit/blob/main/docs/demo.svg) · [CI](https://github.com/KarlDoyle/delivery-health-kit/actions) |
+| [Quarry](https://github.com/KarlDoyle/quarry) | TypeScript, local-first indexing, hybrid retrieval and data architecture | [Demo](https://github.com/KarlDoyle/quarry/blob/main/docs/quarry-demo.svg) · [CI](https://github.com/KarlDoyle/quarry/actions) |
+| [Councillor Tool](https://github.com/KarlDoyle/councillor-tool) | User-facing product delivery, open data and privacy-conscious design | [Live site](https://karldoyle.github.io/councillor-tool/) · [Refresh reports](https://github.com/KarlDoyle/councillor-tool/blob/main/ops/refresh-report.md) |
+
+Further work: [PR Watch](https://github.com/KarlDoyle/pr-watch) (review-flow health), [AI Starter](https://github.com/KarlDoyle/ai-starter-public) (engineering standards), [Marshal](https://github.com/KarlDoyle/marshal-public) and [Moss](https://github.com/KarlDoyle/moss-public) (experimental applied AI).
 
 ## What I bring
 
@@ -50,6 +48,17 @@ Indexes code locally and combines semantic and keyword search. Retrieved source 
 
 [Visual: real local answer with source-file citations — illustrative, not a benchmark](https://github.com/KarlDoyle/quarry/blob/main/docs/quarry-demo.svg)
 
+### [Councillor Tool — civic product](https://github.com/KarlDoyle/councillor-tool)
+
+A live tool helping residents in Dublin City and Dún Laoghaire–Rathdown find councillors and draft an email. No accounts, tracking or backend; emails open in the resident’s own mail app. Official open data is refreshed with link validation and last-good fallback.
+
+**Demonstrates:** public-interest product delivery, open data and maintainability.
+
+[Explore the live interface](https://karldoyle.github.io/councillor-tool/)  
+![Councillor Tool showing North Inner City area selection and councillor results](assets/councillor-tool.jpg)
+
+_Real screenshot of the live interface with an example selection; no personal details entered._
+
 ### [Marshal — code-grounded ticket routing](https://github.com/KarlDoyle/marshal-public)
 
 Marshal is an experimental local-first CLI for engineers triaging thin tickets. It uses Quarry’s code retrieval and CODEOWNERS to suggest likely ownership, with heuristic confidence and runner-up scores. An optional local LLM produces a reviewable draft implementation brief, with unsupported file suggestions flagged. Generated acceptance criteria can describe existing behaviour, so the draft still needs source review.
@@ -73,17 +82,6 @@ Next.js, Python service and local keyword-retrieval templates each include tests
 **Demonstrates:** AI engineering standards, developer enablement, template design, testing, security guardrails and human-owned AI review.
 
 [Visual: copied Python template passing engineering checks — not model-quality evidence](https://github.com/KarlDoyle/ai-starter-public/blob/main/docs/ai-starter-demo.svg)
-
-### [Councillor Tool — civic product](https://github.com/KarlDoyle/councillor-tool)
-
-A live tool helping residents in Dublin City and Dún Laoghaire–Rathdown find councillors and draft an email. No accounts, tracking or backend; emails open in the resident’s own mail app. Official open data is refreshed with link validation and last-good fallback.
-
-**Demonstrates:** public-interest product delivery, open data and maintainability.
-
-[Explore the live interface](https://karldoyle.github.io/councillor-tool/)  
-![Councillor Tool showing North Inner City area selection and councillor results](assets/councillor-tool.jpg)
-
-_Real screenshot of the live interface with an example selection; no personal details entered._
 
 ### Other developer tooling
 
